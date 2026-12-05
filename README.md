@@ -1,7 +1,8 @@
 # Helmet Detector
 
-A web app that detects "With Helmet" and "Without Helmet" in photos.
+**Live demo:** https://helmet-detector-mhnyzb4uqujqfmh8wzpy8a.streamlit.app/
 
+A web app that detects "With Helmet" and "Without Helmet" in photos.
 ## Tech used
 Python, YOLOv5, PyTorch, Streamlit, Google Colab
 
